@@ -12,6 +12,13 @@ to the AI, back on for the next article, off again…
 Simple Campus Proxy turns that back-and-forth into a single click in the menu bar: **on** to search and
 download papers, **off** to use your AI app.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/menu-bar-dark.png">
+    <img src="docs/menu-bar-light.png" width="256" alt="Menu bar icon with the proxy on (green dot) and off (red dot)">
+  </picture>
+</p>
+
 [Türkçe açıklama aşağıda ↓](#türkçe)
 
 ## Features
@@ -23,6 +30,10 @@ download papers, **off** to use your AI app.
 - **No password prompts:** a small, signed helper service changes the network settings, after a one-time approval.
 - Optional **Touch ID** confirmation, **launch at login**, and a built-in **Uninstall…** option.
 - English and Turkish interface; follows your system language.
+
+<p align="center">
+  <img src="docs/settings-en.png" width="420" alt="Simple Campus Proxy settings window">
+</p>
 
 ## Requirements
 
@@ -96,6 +107,13 @@ sonra yine kapat…
 Simple Campus Proxy bu gidip gelmeyi menü çubuğunda tek bir tıklamaya indiriyor: makale aramak ve
 indirmek için **aç**, yapay zekâ uygulamanızı kullanmak için **kapat**.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/menu-bar-dark.png">
+    <img src="docs/menu-bar-light.png" width="256" alt="Menü çubuğu simgesi: proxy açık (yeşil nokta) ve kapalı (kırmızı nokta)">
+  </picture>
+</p>
+
 ### Özellikler
 
 - **Tek tık:** Menü çubuğu simgesine sol tıklayınca proxy açılır ya da kapanır. Sağ tık (veya Control+tık) menüyü açar.
@@ -105,6 +123,10 @@ indirmek için **aç**, yapay zekâ uygulamanızı kullanmak için **kapat**.
 - **Şifre sorulmaz:** Ağ ayarlarını imzalı küçük bir yardımcı servis değiştirir. Bunun için bir kez onay vermeniz yeterli.
 - İsteğe bağlı **Touch ID** onayı, **girişte otomatik başlatma** ve yerleşik **Kaldır…** seçeneği.
 - Türkçe ve İngilizce arayüz. Sistem dilinize göre otomatik seçilir.
+
+<p align="center">
+  <img src="docs/settings-tr.png" width="420" alt="Simple Campus Proxy ayarlar penceresi">
+</p>
 
 ### Gereksinimler
 
