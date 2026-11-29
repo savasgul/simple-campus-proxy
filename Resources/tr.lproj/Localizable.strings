@@ -1,0 +1,105 @@
+/* Simple Campus Proxy — Türkçe çeviri. Anahtarlar İngilizce kaynak metinlerdir. */
+
+/* Ana menü */
+"Settings…" = "Ayarlar…";
+"Close Window" = "Pencereyi Kapat";
+"Quit" = "Çıkış";
+"Edit" = "Düzen";
+"Undo" = "Geri Al";
+"Redo" = "Yinele";
+"Cut" = "Kes";
+"Copy" = "Kopyala";
+"Paste" = "Yapıştır";
+"Select All" = "Tümünü Seç";
+
+/* Menü çubuğu */
+"%@ proxy is ON — click to turn it off" = "%@ proxy'si AÇIK — kapatmak için tıklayın";
+"%@ proxy is OFF — click to turn it on" = "%@ proxy'si KAPALI — açmak için tıklayın";
+"%@ proxy on" = "%@ proxy'si açık";
+"%@ proxy off" = "%@ proxy'si kapalı";
+"Proxy: ON" = "Proxy: AÇIK";
+"Proxy: OFF" = "Proxy: KAPALI";
+"Turn Proxy Off" = "Proxy'yi Kapat";
+"Turn Proxy On" = "Proxy'yi Aç";
+"Launch at Login" = "Girişte Otomatik Başlat";
+
+/* Touch ID */
+"Use Password" = "Şifre Kullan";
+"turn on the %@ proxy" = "%@ proxy'sini açmak";
+"turn off the %@ proxy" = "%@ proxy'sini kapatmak";
+
+/* Uyarılar */
+"Could not change the proxy setting" = "Proxy ayarı değiştirilemedi";
+"Check the details in Settings and try again.\n\n%@" = "Ayarlar'daki bilgileri kontrol edip tekrar deneyin.\n\n%@";
+"Allow the helper service" = "Yardımcı servise izin verin";
+"Simple Campus Proxy uses a small helper to change network settings without asking for your password every time. Turn on “Simple Campus Proxy” under System Settings › General › Login Items & Extensions, then try again." = "Simple Campus Proxy, ağ ayarlarını her seferinde şifrenizi sormadan değiştirmek için küçük bir yardımcı servis kullanır. Sistem Ayarları › Genel › Giriş Öğeleri ve Genişletmeler bölümünde “Simple Campus Proxy”yi açın ve tekrar deneyin.";
+"Open System Settings" = "Sistem Ayarları'nı Aç";
+"Cancel" = "Vazgeç";
+"Could not set the login item" = "Giriş öğesi ayarlanamadı";
+"Settings were saved, but the proxy could not be turned on with the new settings: %@" = "Ayarlar kaydedildi ama proxy yeni ayarlarla açılamadı: %@";
+"Could not set launch at login: %@" = "Girişte başlatma ayarlanamadı: %@";
+"The helper service did not respond. Make sure Simple Campus Proxy is in the Applications folder. If the problem continues, choose Uninstall… from the menu, then open the app again." = "Yardımcı servis yanıt vermedi. Simple Campus Proxy'nin Uygulamalar klasöründe olduğundan emin olun. Sorun sürerse menüden Kaldır… seçeneğini kullanın, ardından uygulamayı yeniden açın.";
+"The helper service could not be installed." = "Yardımcı servis kurulamadı.";
+"Move Simple Campus Proxy to the Applications folder" = "Simple Campus Proxy'yi Uygulamalar klasörüne taşıyın";
+"The app is running from “%@”. Its helper service only works when the app is in the Applications folder. Drag the app to Applications, then open it from there." = "Uygulama “%@” konumundan çalışıyor. Yardımcı servis yalnızca uygulama Uygulamalar klasöründeyken çalışır. Uygulamayı Uygulamalar klasörüne sürükleyin ve oradan açın.";
+
+/* Kaldırma */
+"Uninstall…" = "Kaldır…";
+"Uninstall Simple Campus Proxy?" = "Simple Campus Proxy kaldırılsın mı?";
+"This turns off the proxy, removes the helper service, the login item and your settings, and moves the app to the Trash." = "Proxy kapatılır; yardımcı servis, giriş öğesi ve ayarlarınız silinir; uygulama Çöp Sepeti'ne taşınır.";
+"Uninstall" = "Kaldır";
+"The helper service is not enabled." = "Yardımcı servis etkin değil.";
+"The proxy could not be turned off: %@ You can turn it off in System Settings › Network." = "Proxy kapatılamadı: %@ Sistem Ayarları › Ağ bölümünden kapatabilirsiniz.";
+"Could not remove the helper service: %@" = "Yardımcı servis kaldırılamadı: %@";
+"The app could not be moved to the Trash: %@ Drag it to the Trash yourself." = "Uygulama Çöp Sepeti'ne taşınamadı: %@ Lütfen kendiniz Çöp Sepeti'ne sürükleyin.";
+"Uninstall finished with problems" = "Kaldırma bazı sorunlarla tamamlandı";
+
+/* Doğrulama */
+"The menu bar label cannot be empty." = "Menü çubuğu yazısı boş olamaz.";
+"The menu bar label can be at most 8 characters." = "Menü çubuğu yazısı en fazla 8 karakter olabilir.";
+"The menu bar label contains an invalid character." = "Menü çubuğu yazısında geçersiz karakter var.";
+"The selected network service (%@) was not found on this Mac." = "Seçilen ağ servisi (%@) bu Mac'te bulunamadı.";
+"The PAC address is not valid. Example: https://proxy.university.edu/proxy.pac" = "PAC adresi geçerli değil. Örnek: https://proxy.universite.edu.tr/proxy.pac";
+"Invalid entry in the bypass list: %@" = "Proxy dışı adreslerde geçersiz giriş: %@";
+"The %@ server address is not valid." = "%@ sunucu adresi geçerli değil.";
+"The %@ port must be between 1 and 65535." = "%@ portu 1–65535 arasında olmalı.";
+
+/* Ayarlar penceresi */
+"Simple Campus Proxy Settings" = "Simple Campus Proxy Ayarları";
+"University" = "Üniversite";
+"University name" = "Üniversite adı";
+"e.g. Aydın Adnan Menderes University" = "ör. Aydın Adnan Menderes Üniversitesi";
+"Menu bar label" = "Menü çubuğu yazısı";
+"e.g. ADÜ" = "ör. ADÜ";
+"Preview" = "Önizleme";
+"Connection" = "Bağlantı";
+"Network service" = "Ağ servisi";
+"Proxy type" = "Proxy türü";
+"Automatic (PAC file)" = "Otomatik (PAC dosyası)";
+"Manual (server and port)" = "Manuel (sunucu ve port)";
+"PAC address" = "PAC adresi";
+"Automatic proxy configuration" = "Otomatik proxy yapılandırması";
+"Usually listed on your university's IT page as the “proxy.pac” or “wpad.dat” address." = "Üniversitenizin bilgi işlem sayfasında genellikle “proxy.pac” veya “wpad.dat” adresi olarak verilir.";
+"HTTP server" = "HTTP sunucusu";
+"Port" = "Port";
+"Use the same server for HTTPS" = "HTTPS için aynı sunucuyu kullan";
+"HTTPS server" = "HTTPS sunucusu";
+"Bypass proxy for" = "Proxy kullanılmayacak adresler";
+"Manual proxy" = "Manuel proxy";
+"Separate addresses with commas. Proxy usernames and passwords are not stored here; macOS asks when needed and saves them in Keychain." = "Adresleri virgülle ayırın. Proxy kullanıcı adı ve şifresi burada saklanmaz; gerektiğinde macOS sorar ve Anahtar Zinciri'ne kaydeder.";
+"Behavior" = "Davranış";
+"Require Touch ID to toggle" = "Aç/kapa için Touch ID iste";
+"Launch at login" = "Girişte otomatik başlat";
+"Helper service" = "Yardımcı servis";
+"Status" = "Durum";
+"Enabled" = "Etkin";
+"Waiting for approval" = "Onay bekleniyor";
+"Not installed" = "Kurulu değil";
+"Install" = "Kur";
+"A small helper changes the network settings on the app's behalf, so you don't have to enter your password each time. It must be allowed once in System Settings › General › Login Items & Extensions." = "Ağ ayarlarını uygulama adına küçük bir yardımcı servis değiştirir; böylece her seferinde şifre girmeniz gerekmez. Sistem Ayarları › Genel › Giriş Öğeleri ve Genişletmeler bölümünden bir kez izin verilmesi gerekir.";
+"Import from System" = "Sistemden Al";
+"Fills the form with the proxy settings currently saved for the selected network service." = "Seçili ağ servisinde şu an kayıtlı proxy ayarlarını forma doldurur.";
+"Imported the automatic proxy (PAC) address saved for %@." = "%@ için kayıtlı otomatik proxy (PAC) adresi alındı.";
+"Imported the manual proxy server saved for %@." = "%@ için kayıtlı manuel proxy sunucusu alındı.";
+"No proxy settings are saved for %@." = "%@ için kayıtlı proxy ayarı bulunamadı.";
+"Save" = "Kaydet";
