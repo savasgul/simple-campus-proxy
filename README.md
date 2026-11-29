@@ -32,8 +32,11 @@ download papers, **off** to use your AI app.
 - English and Turkish interface; follows your system language.
 
 <p align="center">
-  <img src="docs/settings-en.png" width="420" alt="Simple Campus Proxy settings window">
+  <img src="docs/settings-en.png" width="380" alt="Settings window: automatic (PAC) proxy">
+  &nbsp;
+  <img src="docs/settings-manual-en.png" width="380" alt="Settings window: manual proxy">
 </p>
+<p align="center"><sub>Automatic (PAC) and manual proxy settings</sub></p>
 
 ## Requirements
 
