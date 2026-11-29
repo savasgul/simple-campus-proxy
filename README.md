@@ -2,9 +2,13 @@
 
 A tiny macOS menu bar app that turns your university's proxy on and off with a single click.
 
-Many universities give access to journals and databases only through a campus proxy, while other
-apps and services stop working while that proxy is on. Simple Campus Proxy lets you switch between
-the two without digging through System Settings.
+Many universities give access to journals and databases only through a campus proxy. But while that
+proxy is on, desktop AI apps and some other services often fail to connect. If you search for papers
+while working with an AI assistant, you end up opening System Settings over and over: proxy off to talk
+to the AI, back on for the next article, off again…
+
+Simple Campus Proxy turns that back-and-forth into a single click in the menu bar: **on** to search and
+download papers, **off** to use your AI app.
 
 [Türkçe açıklama aşağıda ↓](#türkçe)
 
@@ -80,8 +84,13 @@ change `BUNDLE_ID` in `build.sh` and `IDs` in `Shared/HelperProtocol.swift` toge
 Üniversitenizin proxy'sini menü çubuğundan tek tıkla açıp kapatan küçük bir macOS uygulaması.
 
 Birçok üniversite dergilere ve veri tabanlarına erişimi yalnızca kampüs proxy'si üzerinden veriyor.
-Ama proxy açıkken bazı başka uygulamalar ve servisler çalışmıyor. Simple Campus Proxy, Sistem
-Ayarları'na girmeden ikisi arasında geçiş yapmanızı sağlıyor.
+Ama proxy açıkken masaüstü yapay zekâ uygulamaları ve bazı başka servisler çoğu zaman bağlanamıyor.
+Makale tararken bir yandan yapay zekâ asistanıyla çalışıyorsanız, Sistem Ayarları'nı tekrar tekrar
+açmak zorunda kalıyorsunuz: yapay zekâyı kullanmak için proxy'yi kapat, sonraki makale için yeniden aç,
+sonra yine kapat…
+
+Simple Campus Proxy bu gidip gelmeyi menü çubuğunda tek bir tıklamaya indiriyor: makale aramak ve
+indirmek için **aç**, yapay zekâ uygulamanızı kullanmak için **kapat**.
 
 ### Özellikler
 
