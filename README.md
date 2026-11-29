@@ -3,7 +3,9 @@
 A tiny macOS menu bar app that turns your university's proxy on and off with a single click.
 
 Many universities give access to journals and databases only through a campus proxy. But while that
-proxy is on, desktop AI apps and some other services often fail to connect. If you search for papers
+proxy is on, many desktop AI apps fail to connect. Most of them are built on Chromium (Electron), so
+they behave like a browser: their traffic goes through the system proxy, and the campus proxy doesn't
+let it through. (Command-line tools that ignore the system proxy usually keep working.) If you search for papers
 while working with an AI assistant, you end up opening System Settings over and over: proxy off to talk
 to the AI, back on for the next article, off again…
 
@@ -84,7 +86,9 @@ change `BUNDLE_ID` in `build.sh` and `IDs` in `Shared/HelperProtocol.swift` toge
 Üniversitenizin proxy'sini menü çubuğundan tek tıkla açıp kapatan küçük bir macOS uygulaması.
 
 Birçok üniversite dergilere ve veri tabanlarına erişimi yalnızca kampüs proxy'si üzerinden veriyor.
-Ama proxy açıkken masaüstü yapay zekâ uygulamaları ve bazı başka servisler çoğu zaman bağlanamıyor.
+Ama proxy açıkken birçok masaüstü yapay zekâ uygulaması bağlanamıyor. Bunların çoğu Chromium (Electron)
+tabanlı olduğu için tarayıcı gibi davranıyor: trafikleri sistem proxy'sinden geçiyor ve kampüs proxy'si
+bu bağlantıları geçirmiyor. (Sistem proxy'sini kullanmayan komut satırı araçları genelde etkilenmiyor.)
 Makale tararken bir yandan yapay zekâ asistanıyla çalışıyorsanız, Sistem Ayarları'nı tekrar tekrar
 açmak zorunda kalıyorsunuz: yapay zekâyı kullanmak için proxy'yi kapat, sonraki makale için yeniden aç,
 sonra yine kapat…
