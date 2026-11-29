@@ -125,8 +125,11 @@ indirmek için **aç**, yapay zekâ uygulamanızı kullanmak için **kapat**.
 - Türkçe ve İngilizce arayüz. Sistem dilinize göre otomatik seçilir.
 
 <p align="center">
-  <img src="docs/settings-tr.png" width="420" alt="Simple Campus Proxy ayarlar penceresi">
+  <img src="docs/settings-tr.png" width="380" alt="Ayarlar penceresi: otomatik (PAC) proxy">
+  &nbsp;
+  <img src="docs/settings-manual-tr.png" width="380" alt="Ayarlar penceresi: manuel proxy">
 </p>
+<p align="center"><sub>Otomatik (PAC) ve manuel proxy ayarları</sub></p>
 
 ### Gereksinimler
 
