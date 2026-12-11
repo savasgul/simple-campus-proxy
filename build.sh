@@ -11,8 +11,8 @@ set -euo pipefail
 cd "$(dirname "$0")"
 
 NAME="Simple Campus Proxy"
-VERSION="1.1.1"
-BUILD_NUMBER="5"
+VERSION="1.1.2"
+BUILD_NUMBER="6"
 BUNDLE_ID="com.savasgul.SimpleCampusProxy"      # Shared/HelperProtocol.swift içindeki IDs ile aynı olmalı
 HELPER_ID="$BUNDLE_ID.Helper"
 NOTARY_PROFILE="SimpleCampusProxy"
