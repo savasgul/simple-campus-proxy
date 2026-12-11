@@ -140,7 +140,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     func askForHelperApproval() {
         let alert = NSAlert()
         alert.messageText = String(localized: "Allow the helper service")
-        alert.informativeText = String(localized: "Simple Campus Proxy uses a small helper to change network settings without asking for your password every time. Turn on “Simple Campus Proxy” under System Settings › General › Login Items & Extensions, then try again.")
+        alert.informativeText = String(localized: "Simple Campus Proxy uses a small helper to change network settings without asking for your Mac administrator password every time. Turn on “Simple Campus Proxy” under System Settings › General › Login Items & Extensions, then try again.")
         alert.addButton(withTitle: String(localized: "Open System Settings"))
         alert.addButton(withTitle: String(localized: "Cancel"))
         NSApp.activate(ignoringOtherApps: true)

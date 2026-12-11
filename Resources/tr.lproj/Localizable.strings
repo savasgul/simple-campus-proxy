@@ -32,7 +32,7 @@
 "Could not change the proxy setting" = "Proxy ayarı değiştirilemedi";
 "Check the details in Settings and try again.\n\n%@" = "Ayarlar'daki bilgileri kontrol edip tekrar deneyin.\n\n%@";
 "Allow the helper service" = "Yardımcı servise izin verin";
-"Simple Campus Proxy uses a small helper to change network settings without asking for your password every time. Turn on “Simple Campus Proxy” under System Settings › General › Login Items & Extensions, then try again." = "Simple Campus Proxy, ağ ayarlarını her seferinde şifrenizi sormadan değiştirmek için küçük bir yardımcı servis kullanır. Sistem Ayarları › Genel › Giriş Öğeleri ve Genişletmeler bölümünde “Simple Campus Proxy”yi açın ve tekrar deneyin.";
+"Simple Campus Proxy uses a small helper to change network settings without asking for your Mac administrator password every time. Turn on “Simple Campus Proxy” under System Settings › General › Login Items & Extensions, then try again." = "Simple Campus Proxy, ağ ayarlarını her seferinde Mac yönetici şifrenizi sormadan değiştirmek için küçük bir yardımcı servis kullanır. Sistem Ayarları › Genel › Giriş Öğeleri ve Genişletmeler bölümünde “Simple Campus Proxy”yi açın ve tekrar deneyin.";
 "Open System Settings" = "Sistem Ayarları'nı Aç";
 "Cancel" = "Vazgeç";
 "Could not set the login item" = "Giriş öğesi ayarlanamadı";
@@ -86,7 +86,8 @@
 "HTTPS server" = "HTTPS sunucusu";
 "Bypass proxy for" = "Proxy kullanılmayacak adresler";
 "Manual proxy" = "Manuel proxy";
-"Separate addresses with commas. Proxy usernames and passwords are not stored here; macOS asks when needed and saves them in Keychain." = "Adresleri virgülle ayırın. Proxy kullanıcı adı ve şifresi burada saklanmaz; gerektiğinde macOS sorar ve Anahtar Zinciri'ne kaydeder.";
+"Separate addresses with commas." = "Adresleri virgülle ayırın.";
+"Safari does not ask for the proxy username and password. If your proxy requires them, enter them once in System Settings › Network › your connection › Details › Proxies, under Web proxy (HTTP) and Secure web proxy (HTTPS) (their switches can stay off); macOS keeps them in Keychain. This app does not store them." = "Safari proxy kullanıcı adı ve şifresini sormaz. Proxy'niz bunları istiyorsa Sistem Ayarları › Ağ › bağlantınız › Ayrıntılar › Proxy'ler bölümünde, Web Proxy'si (HTTP) ve Güvenli Web Proxy'si (HTTPS) altında bir kez girin (anahtarları kapalı kalabilir); macOS bunları Anahtar Zinciri'nde saklar. Bu uygulama saklamaz.";
 "Behavior" = "Davranış";
 "Require Touch ID to toggle" = "Aç/kapa için Touch ID iste";
 "Launch at login" = "Girişte otomatik başlat";
@@ -96,7 +97,7 @@
 "Waiting for approval" = "Onay bekleniyor";
 "Not installed" = "Kurulu değil";
 "Install" = "Kur";
-"A small helper changes the network settings on the app's behalf, so you don't have to enter your password each time. It must be allowed once in System Settings › General › Login Items & Extensions." = "Ağ ayarlarını uygulama adına küçük bir yardımcı servis değiştirir; böylece her seferinde şifre girmeniz gerekmez. Sistem Ayarları › Genel › Giriş Öğeleri ve Genişletmeler bölümünden bir kez izin verilmesi gerekir.";
+"A small helper changes the network settings on the app's behalf, so you don't have to enter your Mac administrator password each time (this is not the proxy password). It must be allowed once in System Settings › General › Login Items & Extensions." = "Ağ ayarlarını uygulama adına küçük bir yardımcı servis değiştirir; böylece her seferinde Mac yönetici şifrenizi girmeniz gerekmez (bu, proxy şifresi değildir). Sistem Ayarları › Genel › Giriş Öğeleri ve Genişletmeler bölümünden bir kez izin verilmesi gerekir.";
 "Import from System" = "Sistemden Al";
 "Fills the form with the proxy settings currently saved for the selected network service." = "Seçili ağ servisinde şu an kayıtlı proxy ayarlarını forma doldurur.";
 "Imported the automatic proxy (PAC) address saved for %@." = "%@ için kayıtlı otomatik proxy (PAC) adresi alındı.";

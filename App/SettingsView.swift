@@ -72,7 +72,7 @@ struct SettingsView: View {
                     }
                 }
 
-                Section("Connection") {
+                Section {
                     Picker("Network service", selection: $model.draft.service) {
                         ForEach(model.services, id: \.self) { Text(verbatim: $0).tag($0) }
                     }
@@ -81,6 +81,11 @@ struct SettingsView: View {
                         Text("Manual (server and port)").tag(ProxyMode.manual)
                     }
                     .pickerStyle(.radioGroup)
+                } header: {
+                    Text("Connection")
+                } footer: {
+                    Text("Safari does not ask for the proxy username and password. If your proxy requires them, enter them once in System Settings › Network › your connection › Details › Proxies, under Web proxy (HTTP) and Secure web proxy (HTTPS) (their switches can stay off); macOS keeps them in Keychain. This app does not store them.")
+                        .font(.caption).foregroundStyle(.secondary)
                 }
 
                 if model.draft.mode == .auto {
@@ -112,7 +117,7 @@ struct SettingsView: View {
                     } header: {
                         Text("Manual proxy")
                     } footer: {
-                        Text("Separate addresses with commas. Proxy usernames and passwords are not stored here; macOS asks when needed and saves them in Keychain.")
+                        Text("Separate addresses with commas.")
                             .font(.caption).foregroundStyle(.secondary)
                     }
                 }
@@ -143,7 +148,7 @@ struct SettingsView: View {
                 } header: {
                     Text("Helper service")
                 } footer: {
-                    Text("A small helper changes the network settings on the app's behalf, so you don't have to enter your password each time. It must be allowed once in System Settings › General › Login Items & Extensions.")
+                    Text("A small helper changes the network settings on the app's behalf, so you don't have to enter your Mac administrator password each time (this is not the proxy password). It must be allowed once in System Settings › General › Login Items & Extensions.")
                         .font(.caption).foregroundStyle(.secondary)
                 }
             }
@@ -175,9 +180,9 @@ struct SettingsView: View {
     /// Formun kaydırmadan sığacağı yükseklik (gruplu Form kendi yüksekliğini bildirmediği için ekran
     /// görüntüsünden ölçülmüş değerler). Görünen içeriğe göre değişir; ekranın kullanılabilir alanıyla sınırlanır.
     private var windowHeight: CGFloat {
-        var h: CGFloat = 755                                     // Otomatik (PAC) modu
+        var h: CGFloat = 820                                     // Otomatik (PAC) modu
         if model.draft.mode == .manual {
-            h += 105                                             // sunucu, HTTPS anahtarı, bypass + uzun açıklama
+            h += 90                                              // sunucu, HTTPS anahtarı, bypass + açıklama
             if !model.draft.sameForHTTPS { h += 40 }             // ayrı HTTPS sunucusu satırı
         }
         if model.error != nil || model.notice != nil { h += 40 } // mesaj satırı
